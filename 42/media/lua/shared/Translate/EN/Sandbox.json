@@ -1,0 +1,5 @@
+{
+  "Sandbox_CrossedPerfMP": "Crossed performance patch",
+  "Sandbox_CrossedPerfMP_Enabled": "Enabled",
+  "Sandbox_CrossedPerfMP_Enabled_tooltip": "Checks distant Crossed less often. Turn off to run Crossed exactly as without the patch."
+}

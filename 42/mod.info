@@ -1,0 +1,9 @@
+name=Crossed Performance MP
+id=CrossedPerfMP
+author=Bezik
+description=Multiplayer performance patch for Project Crossed. Checks distant Crossed less often, so large hordes cost less FPS.
+poster=poster.png
+require=\Crossed,\CrossedMP
+loadModAfter=\Crossed,\CrossedMP
+versionMin=42.22.2
+modversion=1.0.0

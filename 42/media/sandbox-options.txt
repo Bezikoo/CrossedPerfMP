@@ -1,0 +1,9 @@
+VERSION = 1,
+
+option CrossedPerfMP.Enabled
+{
+    type = boolean,
+    default = true,
+    page = CrossedPerfMP,
+    translation = CrossedPerfMP_Enabled,
+}
