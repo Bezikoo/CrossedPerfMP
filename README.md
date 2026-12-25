@@ -2,6 +2,7 @@
 
 Unofficial multiplayer performance patch for the Project Zomboid (Build 42) mod [Project Crossed](https://steamcommunity.com/sharedfiles/filedetails/?id=3850167515).
 
+- Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3862953474
 - Needs Project Crossed 0.1.30-beta and [CrossedMP](https://steamcommunity.com/sharedfiles/filedetails/?id=3852353596) 1.2.0
 - The server and all players need the mod. Load order: Crossed, CrossedMP, CrossedPerfMP
 
